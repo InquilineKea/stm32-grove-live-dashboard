@@ -1,0 +1,8 @@
+build/
+seeeduino_analog_reader/build/
+seeeduino_analog_reader/build_yun/
+original_firmware_*.bin
+seeeduino_original_firmware_*.hex
+.DS_Store
+__pycache__/
+*.pyc
